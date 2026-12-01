@@ -1,4 +1,4 @@
-### Data & AI Project Manager
+### Data & AI Project Engineer
 
 IA générative · Claude Code · full stack
 
